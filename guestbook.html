@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RHC Inc. - Guestbook</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <div class="top-strip">RHC Inc. Public Information Network • Family Entertainment Since 1931</div>
+    <header class="logo-row">
+      <a href="index.html"><img class="logo" src="assets/logo-rhc.svg" alt="RHC Inc. logo"></a>
+      <div class="status-box">
+        <div><span class="status-light"></span>Public Server: ACTIVE</div>
+        <div>Date: <span id="today-date">loading</span></div>
+        <div>Recommended: 800×600</div>
+        <div>Best Viewed With: Netscape 3.0+</div>
+      </div>
+    </header>
+    <div class="marquee"><span>Welcome guests, parents, partners, and employees. Please enjoy the official RHC Inc. public information network. Follow all posted safety instructions at RHC dining and attraction locations.</span></div>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="nav-title">RHC NET</div>
+        <a class="nav-button " href="index.html">Home</a>
+<a class="nav-button " href="company.html">Company</a>
+<a class="nav-button " href="characters.html">Characters</a>
+<a class="nav-button " href="divisions.html">Divisions</a>
+<a class="nav-button " href="dining.html">Dining</a>
+<a class="nav-button " href="parks.html">Parks</a>
+<a class="nav-button " href="investors.html">Investors</a>
+<a class="nav-button " href="jobs.html">Careers</a>
+<a class="nav-button " href="archive.html">Archive</a>
+<a class="nav-button active" href="guestbook.html">Guestbook</a>
+<a class="nav-button " href="contact.html">Contact</a>
+        <div class="counter">
+          Visitor Count<br>
+          <span class="counter-digits" id="visitor-counter">00000000</span>
+        </div>
+        <div class="badge-box">
+          <img src="assets/new.gif.svg" alt="New badge"><br>
+          <strong>Archive Updated</strong><br>
+          <span class="small-print">Public index only</span>
+        </div>
+        <div class="webring">
+          &lt;&lt; RHC Webring &gt;&gt;<br>
+          <a href="index.html">Previous</a> | <a href="archive.html">Next</a>
+        </div>
+      </aside>
+      <main class="content">
+        
+<div class="window">
+  <div class="window-title">Guestbook</div>
+  <div class="window-body">
+    <h1>RHC Guestbook</h1>
+    <p>Sign our public guestbook. This demo saves messages only in the visitor's browser, so it is safe for a static site prototype.</p>
+    <form id="guestbook-form">
+      <div class="form-row"><label for="guest-name">Your Name</label><input id="guest-name" maxlength="40" placeholder="Anonymous Guest"></div>
+      <div class="form-row"><label for="guest-message">Message</label><textarea id="guest-message" rows="5" maxlength="400" placeholder="Tell us about your visit!"></textarea></div>
+      <button type="submit">Sign Guestbook</button>
+    </form>
+  </div>
+</div>
+<div class="window">
+  <div class="window-title">Recent Local Entries</div>
+  <div class="window-body" id="guestbook-list"></div>
+</div>
+
+      </main>
+    </div>
+    <footer class="footer">
+      © 1931–<span id="current-year"></span> RubberHoseCampbell Inc. This fan-made ARG prototype is a fictional company website.<br>
+      No hidden text, no subliminal messages, no real corporate affiliation.
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
